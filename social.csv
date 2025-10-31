@@ -1,0 +1,13 @@
+campaign_id,platform,campaign_name,start_date,end_date,impressions,clicks,conversions,amount_spent,revenue
+1,Facebook,Diwali Offer Campaign,01-10-2025,10-10-2025,85000,3400,270,15000,42000
+2,Instagram,Festive Discount Ads,05-10-2025,12-10-2025,64000,2900,220,12000,35500
+3,Facebook,New Launch Teaser,20-09-2025,30-09-2025,92000,4100,310,18000,50000
+4,Instagram,End of Season Sale,25-09-2025,05-10-2025,70000,3200,260,13000,39000
+5,Facebook,Clearance Campaign,10-10-2025,20-10-2025,50000,2000,150,9000,25000
+6,Instagram,Back to College Promo,15-08-2025,25-08-2025,55000,2800,200,10000,31000
+7,Facebook,Summer Mega Sale,10-06-2025,20-06-2025,88000,4200,350,17500,53000
+8,Instagram,Monsoon Collection Launch,01-07-2025,10-07-2025,62000,2700,210,11000,34000
+9,Facebook,Republic Day Ads,20-01-2025,28-01-2025,95000,4600,370,19000,56000
+10,Instagram,Valentine Offers,05-02-2025,14-02-2025,78000,3500,290,16000,47000
+11,Facebook,Independence Week Campaign,10-08-2025,18-08-2025,87000,4100,330,17000,49500
+12,Instagram,New Year Sale,25-12-2024,05-01-2025,91000,4300,360,18500,55000
